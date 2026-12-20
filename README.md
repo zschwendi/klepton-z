@@ -81,3 +81,7 @@ WIP or not in a great state:
 Abandoned due to anticheat, JIT mmaping, or other problems:
 
 - VRChat (Steam Frame APK)
+
+## License for new contributions
+
+Zach Schwendiman's new original contributions in this repository use the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE-MITNC). Upstream material keeps its existing terms.
